@@ -69,6 +69,24 @@
       "parentUuid": "d7131adb_56a381c2",
       "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6af94601_ad24aab2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-11-21T18:41:15Z",
+      "side": 1,
+      "message": "Cool, but we should also consider dual speaker mixer paths from now on. Current mixer paths are only available for the tablets.",
+      "parentUuid": "b59273a2_620ecf98",
+      "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
