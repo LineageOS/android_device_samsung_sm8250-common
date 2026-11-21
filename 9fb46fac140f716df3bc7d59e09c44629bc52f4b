@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ae552ca9_24ca6510",
+        "filename": "audio/primary/audio_hw.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-11-21T20:29:43Z",
+      "side": 1,
+      "message": "you might be able to get offsets from sm8250 audio hal, I couldn\u0027t since I\u0027m using 2 generations older prebuilt.",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 47
+      },
+      "revId": "9fb46fac140f716df3bc7d59e09c44629bc52f4b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a461b35c_62a8520f",
         "filename": "proprietary-files.txt",
         "patchSetId": 1
