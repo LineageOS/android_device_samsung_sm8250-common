@@ -16,6 +16,24 @@
       "message": "Are we sure that param config is 1:1 for each device?",
       "revId": "9fb46fac140f716df3bc7d59e09c44629bc52f4b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f65dfc8c_35b12093",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-21T19:42:06Z",
+      "side": 1,
+      "message": "Yes, I checked.",
+      "parentUuid": "a461b35c_62a8520f",
+      "revId": "9fb46fac140f716df3bc7d59e09c44629bc52f4b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
