@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc8aca54_c271b5d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-11-21T18:33:35Z",
+      "side": 1,
+      "message": "I am quite against this change (fow now), due to the slopped reverse engineering attempt. Simon also plans to revert it afaik, due to sound being too high than normal. But maybe we can try to blob the SoundFX library and handle the volume with our audio wrapper?",
+      "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
