@@ -34,6 +34,23 @@
       "parentUuid": "bc8aca54_c271b5d1",
       "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d45c9b85_8e363d14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-11-21T18:35:37Z",
+      "side": 1,
+      "message": "Blobbed effect works fine but we have to handle the volume changes with sec_set_soundbooster_volume.",
+      "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
