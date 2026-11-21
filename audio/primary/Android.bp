@@ -14,6 +14,7 @@ cc_library_shared {
         "libhardware",
         "liblog",
         "libtinyalsa",
+        "//vendor/samsung/sm8250-common:lib_SoundBooster_ver1050",
     ],
     header_libs: [
         "libhardware_headers",
