@@ -51,6 +51,24 @@
       "message": "Blobbed effect works fine but we have to handle the volume changes with sec_set_soundbooster_volume.",
       "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b59273a2_620ecf98",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-21T18:35:51Z",
+      "side": 1,
+      "message": "https://github.com/luk1337/android_device_samsung_gts4lv-common/commit/6e8c3b9a7383354e12ad8e0921b3e4f63f015158",
+      "parentUuid": "d7131adb_56a381c2",
+      "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
