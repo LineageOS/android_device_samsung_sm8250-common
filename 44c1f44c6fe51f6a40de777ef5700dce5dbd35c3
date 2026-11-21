@@ -87,6 +87,23 @@
       "parentUuid": "b59273a2_620ecf98",
       "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9f13276_d65256ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-21T19:09:54Z",
+      "side": 1,
+      "message": "SoundBooster is missing speaker rotation handling, for the record.",
+      "revId": "44c1f44c6fe51f6a40de777ef5700dce5dbd35c3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
