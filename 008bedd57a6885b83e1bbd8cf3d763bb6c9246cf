@@ -34,6 +34,24 @@
       "parentUuid": "c58a64a9_b5ce181d",
       "revId": "008bedd57a6885b83e1bbd8cf3d763bb6c9246cf",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b4cfa51_5a33a140",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-11-22T12:22:18Z",
+      "side": 1,
+      "message": "That may not be possible due to the differences between each generation. They rehauled the mercury handling with AIDL, and even SM8350 and higher mercury configs are different than the SM8250 configs.",
+      "parentUuid": "dea36d6a_98d508b6",
+      "revId": "008bedd57a6885b83e1bbd8cf3d763bb6c9246cf",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
