@@ -1,0 +1,8 @@
+service vendor.thermal-hal /vendor/bin/hw/android.hardware.thermal-service.samsung-sm8250
+    interface aidl android.hardware.thermal.IThermal/default
+    class hal
+    user system
+    group system
+
+on property:init.svc.zygote=restarting
+    restart vendor.thermal-hal

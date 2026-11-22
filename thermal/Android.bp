@@ -1,0 +1,35 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "android.hardware.thermal-service.samsung-sm8250",
+    relative_install_path: "hw",
+    vendor: true,
+    init_rc: ["android.hardware.thermal-service.samsung-sm8250.rc"],
+    vintf_fragments: ["android.hardware.thermal-service.samsung-sm8250.xml"],
+    srcs: [
+        "main.cpp",
+        "Thermal.cpp",
+        "ThermalCore.cpp",
+        "TemperatureProvider.cpp",
+        "Thermistors.cpp",
+        "Predictor.cpp",
+        "IntervalTimer.cpp",
+    ],
+    shared_libs: [
+        "android.hardware.thermal-V3-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "liblog",
+    ],
+    static_libs: [
+        "libjsoncpp",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wextra",
+    ],
+}
