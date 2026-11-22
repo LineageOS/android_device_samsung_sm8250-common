@@ -52,6 +52,24 @@
       "parentUuid": "dea36d6a_98d508b6",
       "revId": "008bedd57a6885b83e1bbd8cf3d763bb6c9246cf",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e2e3636_f2df2d3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-11-22T12:23:06Z",
+      "side": 1,
+      "message": "It\u0027s not consistent between platforms. And of course each SoC will require their own stuff as well.",
+      "parentUuid": "2b4cfa51_5a33a140",
+      "revId": "008bedd57a6885b83e1bbd8cf3d763bb6c9246cf",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
