@@ -347,7 +347,7 @@ PRODUCT_PACKAGES += \
     SPenActions
 
 PRODUCT_PACKAGES += \
-    vendor.samsung.hardware.spen-service
+    vendor.lineage.accessories-service.samsung
 endif
 
 # Sensors

@@ -1,0 +1,16 @@
+# Also serves ISPen, for SPenActions
+add_service(hal_lineage_accessories_default, hal_samsung_spen_service)
+binder_call(hal_samsung_spen_client, hal_lineage_accessories_default)
+binder_call(hal_lineage_accessories_default, spenactions_app)
+
+allow hal_lineage_accessories_default input_device:dir r_dir_perms;
+allow hal_lineage_accessories_default input_device:chr_file r_file_perms;
+
+allow hal_lineage_accessories_default vendor_sysfs_spen:dir search;
+allow hal_lineage_accessories_default vendor_sysfs_spen:file rw_file_perms;
+
+r_dir_file(hal_lineage_accessories_default, efs_file)
+allow hal_lineage_accessories_default mnt_vendor_file:dir search;
+allow hal_lineage_accessories_default sec_efs_file:dir search;
+allow hal_lineage_accessories_default spen_efs_file:dir rw_dir_perms;
+allow hal_lineage_accessories_default spen_efs_file:file create_file_perms;
