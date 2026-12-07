@@ -1,0 +1,13 @@
+type als_luma_sampler, domain, coredomain;
+type als_luma_sampler_exec, system_file_type, exec_type, file_type;
+
+init_daemon_domain(als_luma_sampler)
+
+binder_use(als_luma_sampler)
+binder_call(als_luma_sampler, surfaceflinger)
+binder_call(surfaceflinger, als_luma_sampler)
+
+allow als_luma_sampler surfaceflinger_service:service_manager find;
+
+get_prop(als_luma_sampler, als_luma_prop)
+set_prop(als_luma_sampler, als_luma_prop)

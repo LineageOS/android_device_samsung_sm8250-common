@@ -498,6 +498,9 @@ firmware_directories /vendor/firmware_mnt/image/ /vendor/firmware-modem/image/
 /sys/devices/platform/soc/*.i2c/i2c-*/*-*/iio:device*   in_temp_scale                    0664   system  system
 /sys/devices/platform/soc/*.i2c/i2c-*/*-*/iio:device*   in_temp_scale_available          0664   system  system
 
+# light sensor
+/sys/devices/virtual/sensors/light_sensor    brightness    0664    system    system
+
 # flicker sensor
 /sys/class/sensors/als_rear    name                    0444    system    radio
 /sys/class/sensors/als_rear    vendor                  0444    system    radio

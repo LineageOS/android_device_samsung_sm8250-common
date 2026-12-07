@@ -20,6 +20,8 @@ vendor.calls.                                    u:object_r:vendor_radio_prop:s0
 vendor.seHal.                                    u:object_r:vendor_sehal_prop:s0
 
 # Sensors
+persist.vendor.als.                              u:object_r:vendor_als_prop:s0
+ro.vendor.sensors.als_                           u:object_r:vendor_als_prop:s0
 vendor.sensor.                                   u:object_r:vendor_sensors_prop:s0
 
 # Tee

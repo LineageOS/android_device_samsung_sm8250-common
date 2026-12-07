@@ -1,0 +1,3 @@
+# ALS screen region luminance sampler
+ro.als.sampling_rect                             u:object_r:als_luma_prop:s0
+sys.als.screen_luma                              u:object_r:als_luma_prop:s0

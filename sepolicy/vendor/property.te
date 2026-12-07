@@ -7,5 +7,8 @@ vendor_internal_prop(vendor_sec_nfc_prop)
 # Secure Element
 vendor_internal_prop(vendor_sehal_prop)
 
+# Sensors
+vendor_internal_prop(vendor_als_prop)
+
 # Tee
 vendor_internal_prop(vendor_qseecomd_prop)

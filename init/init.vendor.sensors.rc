@@ -45,6 +45,10 @@ on early-boot
     chmod 0664 /mnt/vendor/persist/sensors/sensors_settings
     chown system system /sys/kernel/boot_adsp/ssr
 
+on boot
+    chown system system /sys/class/sensors/light_sensor/brightness
+    chmod 0664 /sys/class/sensors/light_sensor/brightness
+
 on post-fs-data
     # sensors log dir
     mkdir /data/vendor/sensors 0777 system system
