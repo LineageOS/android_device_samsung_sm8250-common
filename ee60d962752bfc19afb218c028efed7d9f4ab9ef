@@ -52,6 +52,24 @@
       "parentUuid": "b425f5ba_6c0327a4",
       "revId": "ee60d962752bfc19afb218c028efed7d9f4ab9ef",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "574e57b1_633eee02",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-08T22:50:17Z",
+      "side": 1,
+      "message": "Fine, decommonized - https://review.lineageos.org/q/Id01a4a54d5450858d73406d0651f78d99d2a6374. S7+ doesn\u0027t support AoD sensor.",
+      "parentUuid": "494ff8da_113b5b1c",
+      "revId": "ee60d962752bfc19afb218c028efed7d9f4ab9ef",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
