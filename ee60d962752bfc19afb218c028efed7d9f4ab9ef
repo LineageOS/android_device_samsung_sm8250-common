@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e91935a5_1cf3a76b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-12-08T18:55:47Z",
+      "side": 1,
+      "message": "This may break the AoD brightness on gts7xl?",
+      "revId": "ee60d962752bfc19afb218c028efed7d9f4ab9ef",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
