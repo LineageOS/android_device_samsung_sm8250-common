@@ -94,6 +94,30 @@
       },
       "revId": "5890cc87e206edcff7e6bf0101be4466072d63d1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b0af144_32e04255",
+        "filename": "sensors/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-12-09T10:12:25Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "80867855_1d2929f0",
+      "range": {
+        "startLine": 7,
+        "startChar": 19,
+        "endLine": 7,
+        "endChar": 33
+      },
+      "revId": "5890cc87e206edcff7e6bf0101be4466072d63d1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
