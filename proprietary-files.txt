@@ -563,7 +563,7 @@ vendor/lib64/libnetmgrmodemproxy.so|2ed0d9e5d52eca398a529ff389c7773fb84d9ce1
 vendor/lib64/libnetmgrportutils.so|563a7a7e75a3f12ecfed4645bd302dd9921d2303
 vendor/lib64/libnetmgrxfrmutils.so|ef639590f41739ad70180484533e592fa76a5d2c
 vendor/lib64/libnlnetmgr.so|c53116f943cd4b557a27571695ef4db6442814c5
-vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|d166ecfe6b862ae58c196afa6b7ddc6457ae89a8|303018c03a73a36f32d09007e5064a0b0b7d478c
+vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|d166ecfe6b862ae58c196afa6b7ddc6457ae89a8|76f2c5e49456c4d0e1fed3bea9d07df854176056
 vendor/lib64/libsemnativecarrierfeature.so|e7829686630cb468ea43acdeb40bc010b9195f11
 vendor/lib64/libshsc.so|dc602c76de5e853d84306bb00ee5ea3f603be19a
 vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so|47690b36bf2846efd407f65ebb1d13086509c6e1
