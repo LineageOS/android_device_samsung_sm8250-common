@@ -52,6 +52,10 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libril_sem.so', 'libril-samsung.so'),
     'vendor/etc/dolby/dax-default.xml': blob_fixup()
         .regex_replace(r'<volume-leveler-enable\s+value="true"\s*/>', '<volume-leveler-enable value="false" />'),
+    ('vendor/lib/soundfx/libswdap.so', 'vendor/lib/soundfx/libswspatializer.so'): blob_fixup()
+        .remove_needed('libsecaudiocoreutils.so'),
+    'vendor/lib/soundfx/libswspatializer.so': blob_fixup()
+        .remove_needed('spatializer-aidl-V1-cpp.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

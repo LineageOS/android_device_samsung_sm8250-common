@@ -61,13 +61,11 @@ vendor/lib/libprofileparamstorage.so
 vendor/lib/libqtigef.so
 vendor/lib/librecordalive.so;DUMMY_SHARED_LIB
 vendor/lib/libsamsungVoipResampler.so
-vendor/lib/libsecaudiocoreutils.so
 vendor/lib/libsndmonitor.so
 vendor/lib/libspatializerparamstorage.so
 vendor/lib/libspeakercalibration.so
 vendor/lib/libspkrprot.so
 vendor/lib/libsurround_3mic_proc.so
-vendor/lib/spatializer-aidl-V1-cpp.so
 vendor/lib/vendor.qti.hardware.audiohalext@1.0.so
 
 # Audio FX modules
