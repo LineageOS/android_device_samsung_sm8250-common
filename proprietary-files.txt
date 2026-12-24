@@ -62,7 +62,6 @@ vendor/lib/libqtigef.so
 vendor/lib/librecordalive.so;DUMMY_SHARED_LIB
 vendor/lib/libsamsungVoipResampler.so
 vendor/lib/libsecaudiocoreutils.so
-vendor/lib/libsecaudioinfo.so
 vendor/lib/libsndmonitor.so
 vendor/lib/libspatializerparamstorage.so
 vendor/lib/libspeakercalibration.so
@@ -555,8 +554,6 @@ vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.2.so
 
 # RIL-SEC - from dm1qxxx-user 16 BP2A.250605.031.A3 S911BXXS9EZCI release-keys
 vendor/etc/vintf/manifest/vendor.samsung.hardware.radio.exclude.qcom.xml|c940eab2f65cf92ca18104bf74e852bfa12b8580
-vendor/lib64/libVendorSemDataProps.so|7f0a343c1f8a4c800951d6eb82ec4a23e0f1ed2f
-vendor/lib64/libVendorSemTelephonyProps.so|0a595526494f12e7a8d2b1ee4429ea8ade8b2644
 vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|d166ecfe6b862ae58c196afa6b7ddc6457ae89a8|76f2c5e49456c4d0e1fed3bea9d07df854176056
 vendor/lib64/libsemnativecarrierfeature.so|e7829686630cb468ea43acdeb40bc010b9195f11
 vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so|47690b36bf2846efd407f65ebb1d13086509c6e1
@@ -571,12 +568,6 @@ vendor/lib64/libscveObjectTracker.so
 vendor/lib64/libscveObjectTracker_stub.so
 vendor/lib64/vendor.qti.hardware.scve.objecttracker@1.0.so
 vendor/lib64/vendor.qti.hardware.scve.panorama@1.0.so
-
-# SEC features
-vendor/lib/libfloatingfeature.so
-vendor/lib/libsecnativefeature.so
-vendor/lib64/libfloatingfeature.so
-vendor/lib64/libsecnativefeature.so
 
 # Sensors
 vendor/bin/factory.ssc
