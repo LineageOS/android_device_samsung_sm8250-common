@@ -48,6 +48,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libcrypto.so', 'libcrypto-v33.so'),
     'vendor/lib64/libSecC2ComponentStore.so': blob_fixup()
         .add_needed('libcodec2_shim.so'),
+    'vendor/lib64/libnlnetmgr.so': blob_fixup()
+        .add_needed('libnlnetmgr_shim.so'),
     'vendor/lib64/libsec-ril-impl.so': blob_fixup()
         .replace_needed('libril_sem.so', 'libril-samsung.so'),
     'vendor/etc/dolby/dax-default.xml': blob_fixup()
