@@ -25,4 +25,5 @@ wakelock_use(hal_camera_default)
 
 allow hal_camera_default sysfs_oem_memory:file { getattr open read write };
 
+get_prop(hal_camera_default, vendor_radio_prop)
 set_prop(hal_camera_default, sec_camera_prop)

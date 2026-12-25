@@ -15,6 +15,7 @@ ro.vendor.multisim.                              u:object_r:vendor_radio_prop:s0
 ro.vendor.radio.                                 u:object_r:vendor_radio_prop:s0
 ro.vendor.sec.radio.                             u:object_r:vendor_radio_prop:s0
 vendor.calls.                                    u:object_r:vendor_radio_prop:s0
+vendor.ril.                                      u:object_r:vendor_radio_prop:s0
 
 # Secure Element
 vendor.seHal.                                    u:object_r:vendor_sehal_prop:s0
