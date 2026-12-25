@@ -26,5 +26,7 @@ allowxperm rild tun_device:chr_file ioctl { 0x54ca 0x54cb };
 # Allow rild to select the SIM for CS call audio
 hal_client_domain(rild, hal_audio)
 
+r_dir_file(rild, hal_camera_default)
+
 set_prop(rild, vendor_data_ko_prop)
 set_prop(rild, vendor_data_shsusr_prop)
