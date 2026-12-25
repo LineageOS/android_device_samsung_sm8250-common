@@ -552,7 +552,7 @@ vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.2.so
 
 # RIL-SEC - from dm1qxxx-user 16 BP2A.250605.031.A3 S911BXXS9EZCI release-keys
 vendor/etc/vintf/manifest/vendor.samsung.hardware.radio.exclude.qcom.xml|c940eab2f65cf92ca18104bf74e852bfa12b8580
-vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|d166ecfe6b862ae58c196afa6b7ddc6457ae89a8|76f2c5e49456c4d0e1fed3bea9d07df854176056
+vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|d166ecfe6b862ae58c196afa6b7ddc6457ae89a8|522e8233b22e4ba620bf21b06ed704a3ad35d827
 vendor/lib64/libsemnativecarrierfeature.so|e7829686630cb468ea43acdeb40bc010b9195f11
 vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so|47690b36bf2846efd407f65ebb1d13086509c6e1
 vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so|adfd9e42d88a1d3daf9c1112b060cf4f5eb7ea1b

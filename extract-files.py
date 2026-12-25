@@ -51,7 +51,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libnlnetmgr.so': blob_fixup()
         .add_needed('libnlnetmgr_shim.so'),
     'vendor/lib64/libsec-ril-impl.so': blob_fixup()
-        .replace_needed('libril_sem.so', 'libril-samsung.so'),
+        .replace_needed('libril_sem.so', 'libril-samsung.so')
+        .binary_regex_replace(
+            b'/vendor/bin/hw/vendor.samsung.hardware.camera.provider',
+            b'/vendor/bin/hw/android.hardware.camera.provider\x00\x00\x00\x00\x00\x00\x00',
+        ),
     'vendor/etc/dolby/dax-default.xml': blob_fixup()
         .regex_replace(r'<volume-leveler-enable\s+value="true"\s*/>', '<volume-leveler-enable value="false" />'),
     ('vendor/lib/soundfx/libswdap.so', 'vendor/lib/soundfx/libswspatializer.so'): blob_fixup()
