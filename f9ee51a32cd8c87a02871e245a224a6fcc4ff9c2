@@ -16,6 +16,23 @@
       "message": "Do not merge until the original bug is fixed.",
       "revId": "f9ee51a32cd8c87a02871e245a224a6fcc4ff9c2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f10eb041_382c8df8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2027-01-01T09:42:12Z",
+      "side": 1,
+      "message": "Can\u0027t trigger the bug anymore. It was probably a platform side issue...",
+      "revId": "f9ee51a32cd8c87a02871e245a224a6fcc4ff9c2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
