@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02ccb297_7518cf4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2027-01-01T07:21:06Z",
+      "side": 1,
+      "message": "Do not merge until the original bug is fixed.",
+      "revId": "f9ee51a32cd8c87a02871e245a224a6fcc4ff9c2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
