@@ -157,9 +157,6 @@ vendor.gralloc.disable_ubwc=0
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
 
-# Gatekeeper
-ro.hardware.gatekeeper=mdfpp
-
 # Incremental FS
 ro.incremental.enable=true
 
